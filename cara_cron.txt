@@ -1,0 +1,5 @@
+--pertama
+crontab -e
+
+--setup tiap 5 menit
+*/5 * * * * /usr/bin/php /var/www/html/siranap/kirim.php
